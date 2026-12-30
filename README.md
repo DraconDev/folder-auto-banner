@@ -400,3 +400,7 @@ computed metrics to make repeated `f` invocations instant.
 ## License
 
 MIT
+
+---
+
+More open-source tools by Dracon: [dracon.uk](https://dracon.uk)
